@@ -1,0 +1,1723 @@
+{
+ "branches": {
+  "main": {
+   "jobs": [
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "Build snap",
+     "recent_failures": [],
+     "runs": 15,
+     "workflow": "Build Snap"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 2,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "Functional test",
+     "recent_failures": [
+      {
+       "date": "2026-11-23",
+       "run_id": 45112109355,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45112109355/job/137491534214"
+      },
+      {
+       "date": "2026-11-15",
+       "run_id": 43676685587,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43676685587/job/132701029990"
+      }
+     ],
+     "runs": 6,
+     "workflow": "Build Snap"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      }
+     ],
+     "failures": 3,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "Functional test (Kubernetes 1.32)",
+     "recent_failures": [
+      {
+       "date": "2026-12-09",
+       "run_id": 48229138420,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48229138420/job/148054221624"
+      },
+      {
+       "date": "2026-12-03",
+       "run_id": 47036217027,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/47036217027/job/144017222984"
+      },
+      {
+       "date": "2026-11-29",
+       "run_id": 46224861806,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/46224861806/job/141229658264"
+      }
+     ],
+     "runs": 8,
+     "workflow": "Build Snap"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 2
+      }
+     ],
+     "failures": 3,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "Functional test (Kubernetes 1.36)",
+     "recent_failures": [
+      {
+       "date": "2026-12-11",
+       "run_id": 48713838978,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48713838978/job/149748632331"
+      },
+      {
+       "date": "2026-12-09",
+       "run_id": 48229138420,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48229138420/job/148054221692"
+      },
+      {
+       "date": "2026-12-01",
+       "run_id": 46576732707,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/46576732707/job/142405429865"
+      }
+     ],
+     "runs": 8,
+     "workflow": "Build Snap"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 8
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 2,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build / Build snap",
+     "recent_failures": [
+      {
+       "date": "2026-11-23",
+       "run_id": 45211992987,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45211992987/job/137822976032"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43316891914,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43316891914/job/131527127696"
+      }
+     ],
+     "runs": 29,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 1,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build / Functional test",
+     "recent_failures": [
+      {
+       "date": "2026-11-20",
+       "run_id": 44783743602,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44783743602/job/136468343600"
+      }
+     ],
+     "runs": 4,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 6
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 3
+      }
+     ],
+     "failures": 3,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build / Functional test (Kubernetes 1.32)",
+     "recent_failures": [
+      {
+       "date": "2026-12-09",
+       "run_id": 48291419446,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48291419446/job/148267164749"
+      },
+      {
+       "date": "2026-12-03",
+       "run_id": 47145002991,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/47145002991/job/144404186938"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45868966023,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45868966023/job/140091802247"
+      }
+     ],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 6
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 3
+      }
+     ],
+     "failures": 6,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build / Functional test (Kubernetes 1.36)",
+     "recent_failures": [
+      {
+       "date": "2026-12-09",
+       "run_id": 48291419446,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48291419446/job/148267164725"
+      },
+      {
+       "date": "2026-12-07",
+       "run_id": 47794878933,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/47794878933/job/146552435440"
+      },
+      {
+       "date": "2026-12-04",
+       "run_id": 47339692254,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/47339692254/job/145070033635"
+      },
+      {
+       "date": "2026-12-01",
+       "run_id": 46583713164,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/46583713164/job/142428544591"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45842693079,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45842693079/job/139994760453"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45821595113,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45821595113/job/139927330703"
+      }
+     ],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 4
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build / Functional test (resolute, Kubernetes 1.36)",
+     "recent_failures": [],
+     "runs": 4,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 6,
+       "infra_failures": 0,
+       "runs": 6
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 10,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build-microcluster / Build binary",
+     "recent_failures": [
+      {
+       "date": "2026-11-26",
+       "run_id": 45829808612,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45829808612/job/139943317350"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45827015537,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45827015537/job/139933673666"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45821595113,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45821595113/job/139914956134"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45802427454,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45802427454/job/139848821071"
+      },
+      {
+       "date": "2026-11-25",
+       "run_id": 45641830532,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45641830532/job/139302245073"
+      },
+      {
+       "date": "2026-11-24",
+       "run_id": 45423476017,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45423476017/job/138548988171"
+      },
+      {
+       "date": "2026-11-23",
+       "run_id": 45211992987,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45211992987/job/137822975479"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44783743602,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44783743602/job/136452983190"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44702116984,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44702116984/job/136172745021"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43316891914,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43316891914/job/131527128237"
+      }
+     ],
+     "runs": 10,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build-microcluster / Build binary (ubuntu-24.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "build-microcluster / Build binary (ubuntu-26.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 6,
+       "infra_failures": 0,
+       "runs": 6
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 10,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Lint",
+     "recent_failures": [
+      {
+       "date": "2026-11-26",
+       "run_id": 45829808612,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45829808612/job/139943317759"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45827015537,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45827015537/job/139933674131"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45821595113,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45821595113/job/139914956646"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45802427454,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45802427454/job/139848820903"
+      },
+      {
+       "date": "2026-11-25",
+       "run_id": 45641830532,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45641830532/job/139302245535"
+      },
+      {
+       "date": "2026-11-24",
+       "run_id": 45423476017,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45423476017/job/138548988150"
+      },
+      {
+       "date": "2026-11-23",
+       "run_id": 45211992987,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45211992987/job/137822975361"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44783743602,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44783743602/job/136452983907"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44702116984,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44702116984/job/136172745470"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43316891914,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43316891914/job/131527128273"
+      }
+     ],
+     "runs": 10,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Lint (ubuntu-24.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Lint (ubuntu-26.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 6,
+       "infra_failures": 0,
+       "runs": 6
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 10,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Unit tests",
+     "recent_failures": [
+      {
+       "date": "2026-11-26",
+       "run_id": 45829808612,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45829808612/job/139943317393"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45827015537,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45827015537/job/139933673738"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45821595113,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45821595113/job/139914956707"
+      },
+      {
+       "date": "2026-11-26",
+       "run_id": 45802427454,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45802427454/job/139848820946"
+      },
+      {
+       "date": "2026-11-25",
+       "run_id": 45641830532,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45641830532/job/139302245692"
+      },
+      {
+       "date": "2026-11-24",
+       "run_id": 45423476017,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45423476017/job/138548987908"
+      },
+      {
+       "date": "2026-11-23",
+       "run_id": 45211992987,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45211992987/job/137822975550"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44783743602,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44783743602/job/136452983837"
+      },
+      {
+       "date": "2026-11-20",
+       "run_id": 44702116984,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/44702116984/job/136172745533"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43316891914,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43316891914/job/131527128310"
+      }
+     ],
+     "runs": 10,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Unit tests (ubuntu-24.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-golang / Unit tests (ubuntu-26.04)",
+     "recent_failures": [],
+     "runs": 19,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 8
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-python / Lint",
+     "recent_failures": [],
+     "runs": 29,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 8
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 1,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-python / Type Check",
+     "recent_failures": [
+      {
+       "date": "2026-11-12",
+       "run_id": 43316891914,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43316891914/job/131527128499"
+      }
+     ],
+     "runs": 29,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 8
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 2
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 5
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 7
+      }
+     ],
+     "failures": 1,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "test-python / Unit tests",
+     "recent_failures": [
+      {
+       "date": "2026-11-23",
+       "run_id": 45211992987,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/45211992987/job/137822975535"
+      }
+     ],
+     "runs": 29,
+     "workflow": "Push (main)"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 2,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 12
+      },
+      {
+       "failures": 1,
+       "infra_failures": 0,
+       "runs": 12
+      }
+     ],
+     "failures": 5,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "Sync Git Tags from Snap Builds",
+     "recent_failures": [
+      {
+       "date": "2026-12-09",
+       "run_id": 48241259015,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/48241259015/job/148088609299"
+      },
+      {
+       "date": "2026-12-08",
+       "run_id": 47999487785,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/47999487785/job/147250849302"
+      },
+      {
+       "date": "2026-12-01",
+       "run_id": 46710877210,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/46710877210/job/142869680394"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43276059015,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43276059015/job/131384646077"
+      },
+      {
+       "date": "2026-11-12",
+       "run_id": 43214764103,
+       "url": "https://github.com/canonical/snap-openstack/actions/runs/43214764103/job/131171056466"
+      }
+     ],
+     "runs": 120,
+     "workflow": "Sync Git Tags"
+    },
+    {
+     "buckets": [
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 1
+      },
+      {
+       "failures": 0,
+       "infra_failures": 0,
+       "runs": 0
+      }
+     ],
+     "failures": 0,
+     "infra_failures": 0,
+     "infra_kinds": {},
+     "job": "TICS",
+     "recent_failures": [],
+     "runs": 4,
+     "workflow": "TICS scan"
+    }
+   ]
+  },
+  "stable/2024.1": {
+   "jobs": []
+  },
+  "stable/2025.1": {
+   "jobs": []
+  }
+ },
+ "generated_at": "2026-12-11T23:29:24Z",
+ "repo": "canonical/snap-openstack",
+ "schema_version": 1,
+ "window": {
+  "lookback_days": 30,
+  "since": "2026-11-11T23:29:24Z",
+  "until": "2026-12-11T23:29:24Z"
+ }
+}

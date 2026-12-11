@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:45:33Z",
+ "generated_at": "2026-12-11T23:32:33Z",
  "schema_version": 4,
  "sources": {
   "snap-openstack": {
@@ -16,11 +16,11 @@
     {
      "arch": "amd64",
      "base": null,
-     "released_at": "2026-11-08T06:04:23.777394+00:00",
-     "revision": 1169,
+     "released_at": "2026-12-11T12:53:26.107701+00:00",
+     "revision": 1216,
      "risk": "candidate",
      "track": "2024.1",
-     "version": "2024.1-d392d37a"
+     "version": "2024.1-05fab9b4"
     },
     {
      "arch": "amd64",
@@ -34,11 +34,11 @@
     {
      "arch": "amd64",
      "base": null,
-     "released_at": "2026-12-10T22:42:57.922801+00:00",
-     "revision": 1227,
+     "released_at": "2026-12-11T14:55:06.031646+00:00",
+     "revision": 1234,
      "risk": "edge",
      "track": "2024.1",
-     "version": "2024.1-af9dad6f"
+     "version": "2024.1-35895b2b"
     },
     {
      "arch": "amd64",
@@ -52,11 +52,11 @@
     {
      "arch": "amd64",
      "base": null,
-     "released_at": "2026-12-10T22:45:02.674173+00:00",
-     "revision": 1228,
+     "released_at": "2026-12-11T20:52:01.869497+00:00",
+     "revision": 1236,
      "risk": "edge",
      "track": "2026.2",
-     "version": "2026.1-c1f246dd"
+     "version": "2026.2-395a02b6"
     },
     {
      "arch": "amd64",
@@ -158,7 +158,7 @@
      "version": "2023.1"
     }
    ],
-   "collected_at": "2026-12-10T22:45:33Z",
+   "collected_at": "2026-12-11T23:32:33Z",
    "revisions": {
     "1010": {
      "branch": null,
@@ -709,6 +709,20 @@
     "1228": {
      "branch": null,
      "commit": "c1f246dd",
+     "note": "",
+     "provenance": "version string",
+     "retryable": false
+    },
+    "1234": {
+     "branch": null,
+     "commit": "35895b2b",
+     "note": "",
+     "provenance": "version string",
+     "retryable": false
+    },
+    "1236": {
+     "branch": null,
+     "commit": "395a02b6",
      "note": "",
      "provenance": "version string",
      "retryable": false
